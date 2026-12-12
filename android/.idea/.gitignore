@@ -2,5 +2,7 @@
 /shelf/
 /workspace.xml
 deviceManager.xml
+appInsightsSettings.xml
+deploymentTargetSelector.xml
 
 /caches/

@@ -450,12 +450,14 @@ class CameraManager {
 // Wave4
 // * FIXME: kamera web'de açılmıyor (Camera.requestPermissions implement sınırına takılıyor, isNativePlatform ile kontrol edip "native-unrequestable" diye özel bir permission durumu döndürüyoruz, sonra klasik izin mekanizmasında bu durumu aynı granted gibi ignore edip kodu devam ettiriyoruz sonra izin işini getUserMedia'ya bırakıyoruz, "unsupport" ile birazda hata yönetimi) i.b: CameraManager: start, requestCameraPermission; Compass.camera instanceof *: 3 (onError)
 // Wave5
-// TODO: link Open Graph
+// * TODO: link Open Graph ve diğer meta etiketleri i.b: index.html
+// * TODO: English localization i.b: strings/en.json, strings/config.json
 // FIXME: Bulunmayı bekleyen nadir hatalar
 // -- beta.2 end of bundle (uncompleted) --
 // -- beta.3 end of bundle (queue) --
 // -- v1.0.1 --
 // ? (*.*.0 uncompleted)
+
 // ---------------------------------------
 // ? Çözümleri detaylı yazmadım nasıl çözdüğüme ilgili bölümlerden bakabilirsiniz
 // ? *: solved/complete; --: each bundle end/each version start; ?(descriptions): description; ?(syntax): info; !(descriptions): warning; //Wave*: each maintain session; //-*31: split
