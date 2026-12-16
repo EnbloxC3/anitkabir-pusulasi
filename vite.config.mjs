@@ -31,6 +31,7 @@ export default async () => {
     },
     server: {
       host: true,
+      allowedHosts: [".trycloudflare.com"],
     },
     esbuild: {
       jsxFactory: "$jsx",
